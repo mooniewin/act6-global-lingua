@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="style/inicio.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Moon Design">
+  <meta name="description" content="Academia de idiomas, inglés, francés, alemán">
+  <meta name="keywords" content="idiomas, academia, inglés, francés, alemán, cursos, aprender, clases, escuela">
+  <title> Global Lingua - Academia de Idiomas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Global Lingua</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="ingles.html">Inglés</a></li>
+        <li><a href="frances.html">Francés</a></li>
+        <li><a href="aleman.html">Alemán</a></li>
+        <li><a href="#registro">Registro</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>Bienvenidos a Global Lingua</h2>
+      <br>
+      <p><b>Aprende inglés, francés y alemán con los mejores profesores. ¡Inscríbete hoy mismo!</b></p>
+    </section>
+
+    <section id="idiomas">
+      <aside>
+        <h3>¿Por qué elegirnos?</h3>
+        <p>Varias sucursales, profesores nativos, clases interactivas y certificación oficial.</p>
+      </aside>
+
+      <div id="idiomas-grid">
+        <article class="idioma-card">
+          <a href="ingles.html">
+            <img src="images/eua.jpg" alt="Inglés">
+            <h3>Inglés</h3>
+          </a>
+        </article>
+
+        <article class="idioma-card">
+          <a href="frances.html">
+            <img src="images/francia.jpg" alt="Francés">
+            <h3>Francés</h3>
+          </a>
+        </article>
+
+        <article class="idioma-card">
+          <a href="aleman.html">
+            <img src="images/alemania.jpg" alt="Alemán">
+            <h3>Alemán</h3>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="registro">
+      <div class="imagen">
+        <img src="images/registro.jpg" alt="Registro">
+      </div>
+      <form action="" method="POST">
+        <h3>Registro de Aspirantes</h3>
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" name="email" required>
+
+        <label for="idioma">Idioma de interés:</label>
+        <select name="idioma" required>
+          <option value="ingles">Inglés</option>
+          <option value="frances">Francés</option>
+          <option value="aleman">Alemán</option>
+        </select>
+
+        <input type="submit" value="Enviar registro">
+      </form>
+    </section>
+
+    <section id="contacto">
+      <form action="" method="POST">
+        <h3>Contacto</h3>
+        <label for="nombre">Tu nombre:</label>
+        <input type="text" name="nombre" required>
+
+        <label for="mensaje">Tu mensaje:</label>
+        <textarea name="mensaje" rows="4" required></textarea>
+
+        <input type="submit" value="Enviar mensaje">
+      </form>
+      <div class="imagen">
+        <img src="images/contacto.jpg" alt="Contacto">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Global Lingua. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>

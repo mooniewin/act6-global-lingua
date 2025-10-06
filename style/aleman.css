@@ -1,0 +1,133 @@
+/* general */
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #ffffff;
+  color: #2A2A2A;
+}
+
+/* header */
+header {
+  background-color: #8B1E3F;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: #E9C46A;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #ffffff;
+}
+
+/* curso */
+#curso {
+  background-image: url('../images/aleman.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+#curso h2 {
+  font-size: 2em;
+  margin: 0;
+}
+
+#curso p {
+  font-size: 1.2em;
+}
+
+/* caja descripción y horario */
+#descripcion-horario {
+  display: flex; 
+  justify-content: space-between; /* separa en columnas */
+  align-items: stretch; /* estira ambas cajas a la misma altura */
+  gap: 20px; /* espacio entre columnas */
+  margin: 20px 0;
+}
+
+/* cajas */
+#descripcion, #horario {
+  flex: 1; 
+  border: 2px solid #FFD700;
+  border-radius: 10px;
+  margin: 20px;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+/* títulos */
+#descripcion h3, #horario h3 {
+  font-size: 1.5em;
+  color: #8B1E3F;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* texto */
+#descripcion p, #descripcion ul,
+#horario p, #horario ul {
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
+/* listas */
+#descripcion ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+#horario ul {
+  list-style-type: none;
+  padding-left: 0;
+  text-align: left; /* mejor alineado */
+}
+
+
+/* botón */
+.boton {
+  display: block;
+  width: 200px;
+  margin: 20px auto;
+  padding: 10px;
+  text-align: center;
+  background-color: #8B1E3F;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.boton:hover {
+  background-color: #E9C46A;
+  color: #2A2A2A;
+}
+
+/* footer */
+footer {
+  background-color: #2A2A2A;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
